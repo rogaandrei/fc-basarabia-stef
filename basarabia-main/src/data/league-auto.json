@@ -1,180 +1,180 @@
 {
   "source": "https://www.alborzminifotbal.ro/clasament-liga-III-B.html",
-  "round": 14,
+  "round": 15,
   "standings": [
     {
       "team": "Athletic",
-      "p": 14,
-      "w": 10,
+      "p": 15,
+      "w": 11,
       "d": 2,
       "l": 2,
-      "gf": 55,
-      "ga": 27,
-      "pts": 32,
+      "gf": 58,
+      "ga": 28,
+      "pts": 35,
       "zone": "promo"
     },
     {
       "team": "Copiii Zăpezii",
-      "p": 14,
-      "w": 10,
+      "p": 15,
+      "w": 11,
       "d": 1,
       "l": 3,
-      "gf": 52,
-      "ga": 35,
-      "pts": 31,
+      "gf": 54,
+      "ga": 36,
+      "pts": 34,
       "zone": "promo"
     },
     {
       "team": "UCECOM",
-      "p": 14,
-      "w": 10,
+      "p": 15,
+      "w": 11,
       "d": 1,
       "l": 3,
-      "gf": 47,
-      "ga": 33,
-      "pts": 31,
+      "gf": 53,
+      "ga": 35,
+      "pts": 34,
       "zone": "promo"
     },
     {
       "team": "FC Basarabia",
-      "p": 14,
-      "w": 9,
+      "p": 15,
+      "w": 10,
       "d": 2,
       "l": 3,
-      "gf": 52,
-      "ga": 32,
-      "pts": 29,
+      "gf": 55,
+      "ga": 34,
+      "pts": 32,
       "zone": "promoPlayoff"
     },
     {
       "team": "AS FC Real Timișoara",
-      "p": 14,
-      "w": 9,
+      "p": 15,
+      "w": 10,
       "d": 1,
       "l": 4,
-      "gf": 72,
-      "ga": 46,
-      "pts": 28,
+      "gf": 77,
+      "ga": 48,
+      "pts": 31,
       "zone": null
     },
     {
       "team": "Novum Team",
-      "p": 14,
+      "p": 15,
       "w": 8,
       "d": 2,
-      "l": 4,
-      "gf": 44,
-      "ga": 31,
+      "l": 5,
+      "gf": 46,
+      "ga": 36,
       "pts": 26,
       "zone": null
     },
     {
       "team": "BizCaffe",
-      "p": 14,
-      "w": 5,
+      "p": 15,
+      "w": 6,
       "d": 6,
       "l": 3,
-      "gf": 40,
-      "ga": 33,
-      "pts": 21,
+      "gf": 43,
+      "ga": 34,
+      "pts": 24,
       "zone": null
     },
     {
       "team": "FC Terra Tim",
-      "p": 14,
+      "p": 15,
       "w": 6,
       "d": 2,
-      "l": 6,
-      "gf": 39,
-      "ga": 48,
+      "l": 7,
+      "gf": 40,
+      "ga": 50,
       "pts": 20,
       "zone": null
     },
     {
       "team": "Husenii",
-      "p": 14,
+      "p": 15,
       "w": 6,
       "d": 1,
-      "l": 7,
-      "gf": 43,
-      "ga": 46,
+      "l": 8,
+      "gf": 46,
+      "ga": 51,
       "pts": 19,
       "zone": null
     },
     {
+      "team": "TMT",
+      "p": 15,
+      "w": 4,
+      "d": 3,
+      "l": 8,
+      "gf": 38,
+      "ga": 54,
+      "pts": 15,
+      "zone": null
+    },
+    {
+      "team": "Lex TM",
+      "p": 15,
+      "w": 5,
+      "d": 0,
+      "l": 10,
+      "gf": 30,
+      "ga": 51,
+      "pts": 15,
+      "zone": null
+    },
+    {
       "team": "Vitabolic Crew",
-      "p": 14,
+      "p": 15,
       "w": 4,
       "d": 2,
-      "l": 8,
-      "gf": 52,
-      "ga": 65,
+      "l": 9,
+      "gf": 54,
+      "ga": 68,
       "pts": 14,
       "zone": null
     },
     {
       "team": "Plopi",
-      "p": 14,
+      "p": 15,
       "w": 4,
       "d": 2,
-      "l": 8,
-      "gf": 38,
-      "ga": 51,
+      "l": 9,
+      "gf": 39,
+      "ga": 54,
       "pts": 14,
-      "zone": null
-    },
-    {
-      "team": "TMT",
-      "p": 14,
-      "w": 3,
-      "d": 3,
-      "l": 8,
-      "gf": 35,
-      "ga": 53,
-      "pts": 12,
-      "zone": null
-    },
-    {
-      "team": "Lex TM",
-      "p": 14,
-      "w": 4,
-      "d": 0,
-      "l": 10,
-      "gf": 25,
-      "ga": 48,
-      "pts": 12,
       "zone": "relegPlayoff"
     },
     {
       "team": "B 32 Army",
-      "p": 14,
+      "p": 15,
       "w": 3,
       "d": 2,
-      "l": 9,
-      "gf": 23,
-      "ga": 39,
+      "l": 10,
+      "gf": 24,
+      "ga": 42,
       "pts": 11,
       "zone": "releg"
     },
     {
       "team": "AS Viitorul Iohanisfeld",
-      "p": 14,
+      "p": 15,
       "w": 3,
       "d": 2,
-      "l": 9,
-      "gf": 38,
-      "ga": 56,
+      "l": 10,
+      "gf": 39,
+      "ga": 59,
       "pts": 11,
       "zone": "releg"
     },
     {
       "team": "ZF Lifetec",
-      "p": 14,
+      "p": 15,
       "w": 3,
       "d": 1,
-      "l": 10,
-      "gf": 38,
-      "ga": 50,
+      "l": 11,
+      "gf": 40,
+      "ga": 56,
       "pts": 10,
       "zone": "releg"
     }
@@ -1194,8 +1194,8 @@
       "kickoff": "2026-11-28T09:00:00+02:00",
       "home": "B 32 Army",
       "away": "Athletic",
-      "hg": null,
-      "ag": null
+      "hg": 1,
+      "ag": 3
     },
     {
       "round": 15,
@@ -1203,8 +1203,8 @@
       "kickoff": "2026-11-28T10:00:00+02:00",
       "home": "Copiii Zăpezii",
       "away": "FC Terra Tim",
-      "hg": null,
-      "ag": null
+      "hg": 2,
+      "ag": 1
     },
     {
       "round": 15,
@@ -1212,8 +1212,8 @@
       "kickoff": "2026-11-28T11:00:00+02:00",
       "home": "Vitabolic Crew",
       "away": "FC Basarabia",
-      "hg": null,
-      "ag": null
+      "hg": 2,
+      "ag": 3
     },
     {
       "round": 15,
@@ -1221,8 +1221,8 @@
       "kickoff": "2026-11-28T12:00:00+02:00",
       "home": "Lex TM",
       "away": "Husenii",
-      "hg": null,
-      "ag": null
+      "hg": 5,
+      "ag": 3
     },
     {
       "round": 15,
@@ -1230,8 +1230,8 @@
       "kickoff": "2026-11-28T13:00:00+02:00",
       "home": "UCECOM",
       "away": "ZF Lifetec",
-      "hg": null,
-      "ag": null
+      "hg": 6,
+      "ag": 2
     },
     {
       "round": 15,
@@ -1239,8 +1239,8 @@
       "kickoff": "2026-11-28T14:00:00+02:00",
       "home": "AS FC Real Timișoara",
       "away": "Novum Team",
-      "hg": null,
-      "ag": null
+      "hg": 5,
+      "ag": 2
     },
     {
       "round": 15,
@@ -1248,8 +1248,8 @@
       "kickoff": "2026-11-28T15:00:00+02:00",
       "home": "TMT",
       "away": "Plopi",
-      "hg": null,
-      "ag": null
+      "hg": 3,
+      "ag": 1
     },
     {
       "round": 15,
@@ -1257,115 +1257,115 @@
       "kickoff": "2026-11-28T16:00:00+02:00",
       "home": "AS Viitorul Iohanisfeld",
       "away": "BizCaffe",
-      "hg": null,
-      "ag": null
+      "hg": 1,
+      "ag": 3
     }
   ],
   "squad": [
     {
       "name": "Andrei Cebotari",
-      "goals": 9,
+      "goals": 10,
       "yellow": 1,
       "red": 0,
-      "leagueRank": 16
+      "leagueRank": 17
     },
     {
       "name": "Danu Garbuz",
-      "goals": 9,
-      "yellow": 0,
+      "goals": 10,
+      "yellow": 1,
       "red": 0,
-      "leagueRank": 16
+      "leagueRank": 17
     },
     {
       "name": "Viorel Ciugureanu",
       "goals": 7,
       "yellow": 0,
       "red": 0,
-      "leagueRank": 24
+      "leagueRank": 26
+    },
+    {
+      "name": "Ghenadie Rudei",
+      "goals": 5,
+      "yellow": 0,
+      "red": 1,
+      "leagueRank": 37
     },
     {
       "name": "Virgiliu Bubulici",
       "goals": 5,
       "yellow": 1,
       "red": 0,
-      "leagueRank": 36
-    },
-    {
-      "name": "Ghenadie Rudei",
-      "goals": 4,
-      "yellow": 0,
-      "red": 1,
-      "leagueRank": 48
+      "leagueRank": 37
     },
     {
       "name": "Daniel Guma",
       "goals": 3,
       "yellow": 0,
       "red": 0,
-      "leagueRank": 59
+      "leagueRank": 64
     },
     {
       "name": "Alexei Chirpii",
       "goals": 2,
       "yellow": 0,
       "red": 0,
-      "leagueRank": 83
+      "leagueRank": 87
     },
     {
       "name": "Nicolae Prisac",
       "goals": 2,
       "yellow": 0,
       "red": 0,
-      "leagueRank": 83
+      "leagueRank": 87
     },
     {
       "name": "Andrei Roga",
       "goals": 1,
       "yellow": 1,
       "red": 0,
-      "leagueRank": 118
+      "leagueRank": 122
     },
     {
       "name": "Denis Bandol",
       "goals": 1,
       "yellow": 0,
       "red": 0,
-      "leagueRank": 118
+      "leagueRank": 122
     },
     {
       "name": "Ion Mocanu",
       "goals": 1,
       "yellow": 1,
       "red": 0,
-      "leagueRank": 118
+      "leagueRank": 122
     },
     {
       "name": "Laurentiu Stici",
       "goals": 1,
       "yellow": 0,
       "red": 0,
-      "leagueRank": 118
+      "leagueRank": 122
     },
     {
       "name": "Marin Podelniuc",
       "goals": 1,
       "yellow": 0,
       "red": 0,
-      "leagueRank": 118
+      "leagueRank": 122
     },
     {
       "name": "Nicu Zaporojan",
       "goals": 1,
       "yellow": 0,
       "red": 0,
-      "leagueRank": 118
+      "leagueRank": 122
     },
     {
       "name": "Teodor Negru",
       "goals": 1,
       "yellow": 0,
       "red": 0,
-      "leagueRank": 118
+      "leagueRank": 122
     },
     {
       "name": "Flavius Alexandru Vacarita",
@@ -1389,7 +1389,7 @@
       "leagueRank": null
     }
   ],
-  "leagueScorers": 167,
+  "leagueScorers": 171,
   "goalSnapshots": {
     "9": {
       "Danu Garbuz": 7,
@@ -1510,6 +1510,26 @@
       "Flavius Alexandru Vacarita": 0,
       "Sergiu Andronic": 0,
       "Sergiu Dohotaru": 0
+    },
+    "15": {
+      "Andrei Cebotari": 10,
+      "Danu Garbuz": 10,
+      "Viorel Ciugureanu": 7,
+      "Ghenadie Rudei": 5,
+      "Virgiliu Bubulici": 5,
+      "Daniel Guma": 3,
+      "Alexei Chirpii": 2,
+      "Nicolae Prisac": 2,
+      "Andrei Roga": 1,
+      "Denis Bandol": 1,
+      "Ion Mocanu": 1,
+      "Laurentiu Stici": 1,
+      "Marin Podelniuc": 1,
+      "Nicu Zaporojan": 1,
+      "Teodor Negru": 1,
+      "Flavius Alexandru Vacarita": 0,
+      "Sergiu Andronic": 0,
+      "Sergiu Dohotaru": 0
     }
   },
   "autoScorers": {
@@ -1588,6 +1608,20 @@
       },
       {
         "name": "Ion Mocanu",
+        "goals": 1
+      }
+    ],
+    "15": [
+      {
+        "name": "Andrei Cebotari",
+        "goals": 1
+      },
+      {
+        "name": "Danu Garbuz",
+        "goals": 1
+      },
+      {
+        "name": "Ghenadie Rudei",
         "goals": 1
       }
     ]
